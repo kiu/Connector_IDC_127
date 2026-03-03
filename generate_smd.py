@@ -23,7 +23,7 @@ def pad(num, x, y):
     pt('(pad "{0}" smd roundrect'.format(num))
     pt('(at {0} {1})'.format(x, y))
     pt('(size 2.5 0.74)')
-    pt('(layers "F.Cu" "F.Mask")')
+    pt('(layers "F.Cu" "F.Mask" "F.Paste")')
     pt('(roundrect_rratio 0.245098)')
     print_uuid()
     pt(')')
